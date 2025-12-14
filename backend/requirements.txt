@@ -1,0 +1,7 @@
+Flask
+flask-cors
+pandas
+reportlab
+pypdf
+Pillow
+openpyxl
